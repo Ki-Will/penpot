@@ -15,6 +15,8 @@ from tabulate import tabulate
 from getpass import getpass
 from urllib.parse import urlparse
 
+import utils.transport
+import utils.session
 PREPL_URI = "tcp://localhost:6063"
 
 def get_prepl_conninfo():
